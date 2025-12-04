@@ -33,9 +33,7 @@ export const Navbar: React.FC = () => {
     <header className="fixed inset-x-0 top-0 z-40 border-b border-ink-soft bg-ink/95 backdrop-blur">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-lg font-black text-shell shadow-lg">
-            TB
-          </div>
+          <img src="/TheeBazaar-Logo.jpg" alt="Thee Bazaar Logo" className="h-9 w-9 object-contain rounded-full shadow-lg" />
           <div className="flex flex-col leading-tight">
             <span className="text-sm font-semibold">
               Thee Bazaar Carwash

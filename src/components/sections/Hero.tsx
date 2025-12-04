@@ -21,14 +21,12 @@ export const Hero: React.FC = () => {
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-ink via-ink-soft to-shell/5">
-      {/* background video */}
+      {/* background carousel */}
       <div className="absolute inset-0">
-        <video
-          autoPlay
-          muted
-          loop
+        <img
+          src={slides[index]}
+          alt="Hero"
           className="absolute inset-0 h-full w-full object-cover"
-          src="/videos/carwash-hero.mp4"
         />
         <div className="absolute inset-0 bg-black/60" />
       </div>
